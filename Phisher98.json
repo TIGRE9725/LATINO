@@ -25,6 +25,29 @@
         "jarHash": "sha256-0f765b9831d0d60bc2cd9c3bedc3c9b412e709315607d8e747a8bfc7ed7f580e"
     },
     {
+        "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Kimera.cs3",
+        "status": 1,
+        "version": 1,
+        "name": "Kimera",
+        "internalName": "Kimera",
+        "authors": [
+            "Phisher98"
+        ],
+        "description": "Kimera (kimeraweb.com) - Movies, Series, Anime, Dramas, Donghua in Spanish (Latino)",
+        "fileSize": 143578,
+        "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+        "language": "mx",
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "AsianDrama"
+        ],
+        "iconUrl": "https://www.google.com/s2/favicons?domain=kimeraweb.com&sz=%size%",
+        "apiVersion": 1,
+        "fileHash": "sha256-e2fd488657da8529134b99b945a470f8724eff79fdd2c8c9a64c7ff7518516b8"
+    },
+    {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Jellyfin.cs3",
         "status": 1,
         "version": 4,
