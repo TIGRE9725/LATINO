@@ -21,6 +21,27 @@
         "fileHash": "sha256-fcf47ba472388c30843a5878f370987f58ceea462597afcadf913dd0ad1d6798"
     },
     {
+        "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/Animejara.cs3",
+        "status": 1,
+        "version": 4,
+        "name": "Animejara",
+        "internalName": "Animejara",
+        "authors": [
+            "ByAyzen"
+        ],
+        "description": "Ver anime online, subtitulado y/o doblado al espa\u00f1ol latino HD y completamente gratis. Aqu\u00ed podr\u00e1s ver y descargar todas tus series preferidas sin anuncios.",
+        "fileSize": 21513,
+        "repositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
+        "language": "mx",
+        "tvTypes": [
+            "Anime",
+            "AnimeMovie"
+        ],
+        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://ww1.henaojara.net/&size=128",
+        "apiVersion": 1,
+        "fileHash": "sha256-54f4e096c14cd8715976b1ac96823973d19685d1fd39df6252674964e5f48bc8"
+    },
+    {
         "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/AnimeYTX.cs3",
         "status": 1,
         "version": 9,
@@ -101,6 +122,28 @@
         "iconUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://ww3.gnulahd.nu/&size=128",
         "apiVersion": 1,
         "fileHash": "sha256-a8be877d161ef649cc7ba25c70beb0c0dcbe1786d491889f8e6b883eb23f622f"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/Hackstore.cs3",
+        "status": 1,
+        "version": 2,
+        "name": "Hackstore",
+        "internalName": "Hackstore",
+        "authors": [
+            "ByAyzen"
+        ],
+        "description": "Descargar peliculas, series y animes en alta calidad de forma r\u00e1pida y segura. Disfruta de una amplia selecci\u00f3n de contenido. \u00a1Empieza hoy mismo!",
+        "fileSize": 42915,
+        "repositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
+        "language": "es",
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime"
+        ],
+        "iconUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://hackstore2.com/&size=128",
+        "apiVersion": 1,
+        "fileHash": "sha256-d0ae64df7d3de29e9bdbf4e229a91c44ba2c1aa91926665f6e47229e191f52ad"
     },
     {
         "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/Henaojara.cs3",
