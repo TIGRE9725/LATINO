@@ -84,14 +84,14 @@
     {
         "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/Flixlatam.cs3",
         "status": 1,
-        "version": 8,
+        "version": 11,
         "name": "Flixlatam",
         "internalName": "Flixlatam",
         "authors": [
             "ByAyzen"
         ],
         "description": "Mira tus Series, Pel\u00edculas y Animes en Latino Online!",
-        "fileSize": 41676,
+        "fileSize": 78330,
         "repositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
         "language": "mx",
         "tvTypes": [
@@ -99,19 +99,19 @@
         ],
         "iconUrl": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://flixlatam.com&size=128",
         "apiVersion": 1,
-        "fileHash": "sha256-eb6824a7efe8f78ae9410f2ba5e0b807fde9d9e7eecf21699923ebdc6693dae6"
+        "fileHash": "sha256-2aa8fb854258405ea0ce6c6c56a563dec5c52efc547c8337bc09198ed1076deb"
     },
     {
         "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/Gnulahd.cs3",
         "status": 1,
-        "version": 10,
+        "version": 13,
         "name": "Gnulahd",
         "internalName": "Gnulahd",
         "authors": [
             "ByAyzen"
         ],
         "description": "GnulaHD",
-        "fileSize": 37159,
+        "fileSize": 74408,
         "repositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
         "language": "mx",
         "tvTypes": [
@@ -121,7 +121,7 @@
         ],
         "iconUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://ww3.gnulahd.nu/&size=128",
         "apiVersion": 1,
-        "fileHash": "sha256-a8be877d161ef649cc7ba25c70beb0c0dcbe1786d491889f8e6b883eb23f622f"
+        "fileHash": "sha256-4c57118add1d28744e25177de7b18e4ae5fd2f93be1ee74821d0fae709161d0c"
     },
     {
         "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/Hackstore.cs3",
